@@ -1,0 +1,310 @@
+{
+  "dutyRequests": [
+    {
+      "id": "REQ-1047",
+      "serviceId": "locum-rmo",
+      "serviceTitle": "Locum RMO Services",
+      "city": "Pune",
+      "shiftPattern": "Day / Morning Shift",
+      "organisation": "city care Hospital",
+      "contactPhone": "3366558899",
+      "notes": "ICU doctor",
+      "status": "Deployed",
+      "assignedDoctor": "Dr. Bandu Bhise (BAMS)",
+      "createdAt": "2026-11-27 16:57",
+      "priority": "Standard"
+    },
+    {
+      "id": "REQ-1041",
+      "serviceId": "hospital-duty",
+      "serviceTitle": "Regular Hospital Duty Doctor Services",
+      "city": "Pune",
+      "shiftPattern": "12-Hour / 24-Hour Rotational",
+      "organisation": "Sahyadri Multispeciality Wing, Baner",
+      "contactPhone": "+91 98220 44120",
+      "notes": "Need 2 MBBS/RMO doctors for General Ward & Casualty night rotation.",
+      "status": "Deployed",
+      "assignedDoctor": "",
+      "createdAt": "2026-11-27 14:20",
+      "priority": "Urgent"
+    },
+    {
+      "id": "REQ-1040",
+      "serviceId": "locum-rmo",
+      "serviceTitle": "Locum RMO Services",
+      "city": "PCMC",
+      "shiftPattern": "Night Shift",
+      "organisation": "Lotus Maternity & Nursing Home, Nigdi",
+      "contactPhone": "+91 97650 88210",
+      "notes": "Cover RMO leave for 5 days starting tonight.",
+      "status": "Matched",
+      "assignedDoctor": "Dr. Rohan Deshmukh (MBBS, RMO)",
+      "createdAt": "2026-11-27 11:45",
+      "priority": "Urgent"
+    },
+    {
+      "id": "REQ-1039",
+      "serviceId": "ambulance-doctor",
+      "serviceTitle": "Ambulance Doctor Services",
+      "city": "Mumbai",
+      "shiftPattern": "Urgent Replacement",
+      "organisation": "LifeLine Cardiac Fleet",
+      "contactPhone": "+91 98190 33412",
+      "notes": "Inter-city critical patient transfer from Pune to Mumbai.",
+      "status": "Deployed",
+      "assignedDoctor": "Dr. Sneha Kulkarni (MBBS, ACLS)",
+      "createdAt": "2026-11-27 09:15",
+      "priority": "Critical"
+    },
+    {
+      "id": "REQ-1038",
+      "serviceId": "ohc-services",
+      "serviceTitle": "OHC Doctor & Allied Services",
+      "city": "Pune",
+      "shiftPattern": "Full-Time / Part-Time OHC",
+      "organisation": "Skyline Infra Towers Phase II, Hinjewadi",
+      "contactPhone": "+91 99230 71205",
+      "notes": "Full-time OHC doctor + 1 paramedic for 450 site workers.",
+      "status": "Deployed",
+      "assignedDoctor": "Dr. Amit Joshi (BAMS, OHC)",
+      "createdAt": "2026-11-26 16:30",
+      "priority": "Standard"
+    },
+    {
+      "id": "REQ-1037",
+      "serviceId": "home-visit",
+      "serviceTitle": "Home Visit Services",
+      "city": "Nashik",
+      "shiftPattern": "Home Visit Appointment",
+      "organisation": "Mrs. Sunanda Gokhale (Senior Citizen)",
+      "contactPhone": "+91 94222 19840",
+      "notes": "Post-operative follow-up check-up & dressing.",
+      "status": "Completed",
+      "assignedDoctor": "Dr. Neha Patil (MBBS)",
+      "createdAt": "2026-11-26 10:10",
+      "priority": "Standard"
+    }
+  ],
+  "doctors": [
+    {
+      "id": "DOC-207",
+      "name": "Dr. Bandu Bhise",
+      "qualification": "BAMS",
+      "role": "ICU Duty Doctor",
+      "city": "Pune",
+      "experience": "2",
+      "shiftPreference": "Evening Shift",
+      "phone": "5566998855",
+      "regNo": "I-11489A",
+      "status": "Available",
+      "verified": true,
+      "enrolledAt": "2026-11-27 16:56"
+    },
+    {
+      "id": "DOC-201",
+      "name": "Dr. Rohan Deshmukh",
+      "qualification": "MBBS",
+      "role": "RMO / Ward Duty Doctor",
+      "city": "PCMC",
+      "experience": "4 yrs",
+      "shiftPreference": "Night / Rotational",
+      "phone": "+91 98231 10452",
+      "status": "On Duty",
+      "verified": true
+    },
+    {
+      "id": "DOC-202",
+      "name": "Dr. Sneha Kulkarni",
+      "qualification": "MBBS (ACLS/BLS)",
+      "role": "Emergency & Ambulance Doctor",
+      "city": "Mumbai",
+      "experience": "5 yrs",
+      "shiftPreference": "24-Hour / Emergency",
+      "phone": "+91 98672 44019",
+      "status": "On Duty",
+      "verified": true
+    },
+    {
+      "id": "DOC-203",
+      "name": "Dr. Amit Joshi",
+      "qualification": "BAMS, PGDEMS",
+      "role": "OHC Site Doctor",
+      "city": "Pune",
+      "experience": "6 yrs",
+      "shiftPreference": "Day Shift (Full-Time)",
+      "phone": "+91 97641 22980",
+      "status": "On Duty",
+      "verified": true
+    },
+    {
+      "id": "DOC-204",
+      "name": "Dr. Neha Patil",
+      "qualification": "MBBS",
+      "role": "General Physician / Home Visit",
+      "city": "Nashik",
+      "experience": "3 yrs",
+      "shiftPreference": "Morning / Flexible",
+      "phone": "+91 94230 55109",
+      "status": "Available",
+      "verified": true
+    },
+    {
+      "id": "DOC-205",
+      "name": "Dr. Vikramaditya Shinde",
+      "qualification": "MBBS, IDCCM",
+      "role": "ICU Duty Doctor",
+      "city": "Pune",
+      "experience": "7 yrs",
+      "shiftPreference": "12-Hour Rotational",
+      "phone": "+91 98901 77431",
+      "status": "Available",
+      "verified": true
+    },
+    {
+      "id": "DOC-206",
+      "name": "Dr. Priya Nair",
+      "qualification": "BAMS",
+      "role": "DMO / Ward Duty Doctor",
+      "city": "PCMC",
+      "experience": "4 yrs",
+      "shiftPreference": "Evening / Night",
+      "phone": "+91 95520 31874",
+      "status": "Available",
+      "verified": true
+    }
+  ],
+  "hospitals": [
+    {
+      "id": "HSP-301",
+      "name": "Sahyadri Multispeciality Wing",
+      "type": "Multi-Department Hospital",
+      "city": "Pune",
+      "departments": "General Wards, ICU, Casualty",
+      "shiftPattern": "12-Hour & 24-Hour Rotational",
+      "activeDoctors": 4,
+      "contactPerson": "Dr. Meera Kale (MS)",
+      "phone": "+91 98220 44120",
+      "status": "Active Partner"
+    },
+    {
+      "id": "HSP-302",
+      "name": "Lotus Maternity & Nursing Home",
+      "type": "Nursing & Maternity Home",
+      "city": "PCMC",
+      "departments": "Ward & Casualty",
+      "shiftPattern": "Morning, Evening & Night",
+      "activeDoctors": 2,
+      "contactPerson": "Mr. Suresh Chavan (Admin)",
+      "phone": "+91 97650 88210",
+      "status": "Active Partner"
+    },
+    {
+      "id": "HSP-303",
+      "name": "Apex Critical Care Centre",
+      "type": "Hospital & ICU",
+      "city": "Mumbai",
+      "departments": "ICU, Emergency",
+      "shiftPattern": "24-Hour Cover",
+      "activeDoctors": 3,
+      "contactPerson": "Dr. Rajeshwar Rao",
+      "phone": "+91 98201 66789",
+      "status": "Active Partner"
+    },
+    {
+      "id": "HSP-304",
+      "name": "Godavari Polyclinic & Day-Care",
+      "type": "Polyclinic & Day-Care",
+      "city": "Nashik",
+      "departments": "OPD, Casualty",
+      "shiftPattern": "Locum RMO Flexible",
+      "activeDoctors": 1,
+      "contactPerson": "Dr. Kavita Pawar",
+      "phone": "+91 94222 89011",
+      "status": "Onboarding"
+    }
+  ],
+  "constructionSites": [
+    {
+      "id": "OHC-401",
+      "siteName": "Skyline Infra Towers Phase II",
+      "builder": "Skyline Developers Pvt. Ltd.",
+      "city": "Pune",
+      "workersCount": 450,
+      "staffing": "1 Full-Time OHC Doctor + 1 Paramedic",
+      "servicesActive": "Pre-employment check-ups, First-aid, Medical records",
+      "status": "Operational"
+    },
+    {
+      "id": "OHC-402",
+      "siteName": "Metro Corridor Elevated Package-04",
+      "builder": "Apex Infrastructure Corp.",
+      "city": "PCMC",
+      "workersCount": 620,
+      "staffing": "2 Rotational OHC Doctors + 2 Nurses",
+      "servicesActive": "24/7 Injury response, Hygiene sessions, Hospital tie-up",
+      "status": "Operational"
+    },
+    {
+      "id": "OHC-403",
+      "siteName": "Harbour Logistics & Warehousing Park",
+      "builder": "Bhoomi Builders & Contractors",
+      "city": "Mumbai",
+      "workersCount": 310,
+      "staffing": "1 Part-Time OHC Doctor + 1 First-Aid Staff",
+      "servicesActive": "Periodic worker check-ups & OHC documentation",
+      "status": "Operational"
+    },
+    {
+      "id": "OHC-404",
+      "siteName": "Sinnar Industrial Expansion Zone",
+      "builder": "Nashik Industrial Infra",
+      "city": "Nashik",
+      "workersCount": 280,
+      "staffing": "1 Full-Time OHC Doctor",
+      "servicesActive": "Site OHC setup in progress",
+      "status": "Setup Scheduled"
+    }
+  ],
+  "ambulances": [
+    {
+      "id": "AMB-501",
+      "fleetName": "LifeLine Cardiac Fleet — MH-12-NX-4021",
+      "vehicleType": "ALS Cardiac ICU Ambulance",
+      "city": "Pune",
+      "assignedDoctor": "Dr. Sneha Kulkarni",
+      "transferScope": "Inter-hospital & Inter-city (Pune ↔ Mumbai)",
+      "contactPhone": "+91 98190 33412",
+      "status": "Active Transfer"
+    },
+    {
+      "id": "AMB-502",
+      "fleetName": "PCMC Rapid Response — MH-14-NX-8812",
+      "vehicleType": "ALS Emergency Ambulance",
+      "city": "PCMC",
+      "assignedDoctor": "On-Call Pool (Rotational)",
+      "transferScope": "Emergency & Critical Transfers",
+      "contactPhone": "+91 98234 55671",
+      "status": "Standby Ready"
+    },
+    {
+      "id": "AMB-503",
+      "fleetName": "MetroCare Fleet Partner — MH-01-NX-1190",
+      "vehicleType": "Cardiac & Ventilator Support",
+      "city": "Mumbai",
+      "assignedDoctor": "Dr. Kunal Mehta (On-Call)",
+      "transferScope": "Inter-hospital & Corporate ERT",
+      "contactPhone": "+91 98205 12098",
+      "status": "Standby Ready"
+    },
+    {
+      "id": "AMB-504",
+      "fleetName": "Sahyadri Highway Rescue — MH-15-NX-3304",
+      "vehicleType": "BLS / ALS Trauma Support",
+      "city": "Nashik",
+      "assignedDoctor": "On-Call Pool",
+      "transferScope": "Planned & Urgent Transfers",
+      "contactPhone": "+91 94227 40112",
+      "status": "Standby Ready"
+    }
+  ]
+}
